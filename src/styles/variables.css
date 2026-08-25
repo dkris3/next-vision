@@ -1,0 +1,13 @@
+:root {
+  --color-black: #0c1014;
+  --color-white: #f5f3ed;
+  --color-yellow: #f4e600;
+  --color-red: #e52521;
+  --color-orange: #f2b51d;
+  --color-purple: #8b3fd1;
+  --color-blue: #315bc7;
+  --font-primary: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 700;
+}

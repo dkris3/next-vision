@@ -1,6 +1,4 @@
-const defaultItems = ['NEXT VISION', 'THRIFT', 'REWORK', 'CREATE', 'ONE OF ONE']
-
-function Marquee({ items = defaultItems, direction = 'left', tone = 'yellow' }) {
+function Marquee({ items, direction = 'left', tone = 'yellow' }) {
   const content = items.map((item, index) => (
     <span className="marquee-item" key={`${item}-${index}`}>
       {item}<b aria-hidden="true">✦</b>
