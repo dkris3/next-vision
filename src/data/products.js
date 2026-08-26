@@ -6,7 +6,10 @@ export const thriftProducts = [
 ]
 
 export const madeProducts = [
-  { id: 'NV-001', name: 'Vision Hoodie', category: 'MADE', size: 'L', availability: 'LIMITED', image: '/images/products/made/made-001.jpg', description: 'A heavyweight original cut with a soft hand and an uncompromising point of view.' },
-  { id: 'NV-002', name: 'Patchwork Jacket', category: 'MADE', size: 'M', availability: 'ONE OF ONE', image: '/images/products/made/made-002.jpg', description: 'Reclaimed panels, rebuilt proportions, one singular result.' },
-  { id: 'NV-003', name: 'NV Logo Tee', category: 'MADE', size: 'XL', availability: 'LIMITED', image: '/images/products/made/made-003.jpg', description: 'The essential uniform. Printed, packed and ready for the street.' },
+  { id: 'NV-001', name: 'NEXT VISION MADE 001', category: 'MADE', image: '/images/products/made/made-001.PNG' },
+  { id: 'NV-002', name: 'NEXT VISION MADE 002', category: 'MADE', image: '/images/products/made/made-002.PNG' },
+  { id: 'NV-003', name: 'NEXT VISION MADE 003', category: 'MADE', image: '/images/products/made/made-003.PNG' },
+  { id: 'NV-004', name: 'NEXT VISION MADE 004', category: 'MADE', image: '/images/products/made/made-004.PNG' },
+  { id: 'NV-005', name: 'NEXT VISION MADE 005', category: 'MADE', image: '/images/products/made/made-005.PNG' },
+  { id: 'NV-006', name: 'NEXT VISION MADE 006', category: 'MADE', image: '/images/products/made/made-006.PNG' },
 ]

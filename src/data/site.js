@@ -11,7 +11,7 @@ export const siteConfig = {
 
 export const heroContent = {
   eyebrow: 'INDEPENDENT CLOTHING BRAND / MANILA — 2026',
-  statement: ['WE FIND IT.', 'WE CHANGE IT.', 'WE MAKE IT NEXT.'],
+  statement: ['REMEMBER THE NAME'],
 }
 
 export const whyContent = {
